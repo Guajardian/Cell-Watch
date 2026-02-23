@@ -21,9 +21,16 @@ public static class ReportGenerator
     /// </summary>
     public static void Generate(DiagnosticData data, string outputPath)
     {
+        File.WriteAllText(outputPath, GenerateHtml(data), System.Text.Encoding.UTF8);
+    }
+
+    /// <summary>
+    /// Generate the full HTML report and return it as a string (for WebView2).
+    /// </summary>
+    public static string GenerateHtml(DiagnosticData data)
+    {
         var json = JsonSerializer.Serialize(data, JsonOpts);
-        var html = HtmlTemplate.Replace("__CELLWATCH_DATA__", json);
-        File.WriteAllText(outputPath, html, System.Text.Encoding.UTF8);
+        return HtmlTemplate.Replace("__CELLWATCH_DATA__", json);
     }
 
     // ═══════════════════════════════════════════════════════════════
