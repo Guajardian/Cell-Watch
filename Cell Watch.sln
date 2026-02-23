@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CellWatch", "CellWatch\CellWatch.csproj", "{D0F221FF-0D56-C868-92F1-CE783E1A853D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D0F221FF-0D56-C868-92F1-CE783E1A853D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0F221FF-0D56-C868-92F1-CE783E1A853D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0F221FF-0D56-C868-92F1-CE783E1A853D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0F221FF-0D56-C868-92F1-CE783E1A853D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {77FAC102-FA7D-412D-8A12-7AD329EE774B}
+	EndGlobalSection
+EndGlobal
